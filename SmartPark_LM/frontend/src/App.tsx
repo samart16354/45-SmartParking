@@ -7,7 +7,7 @@ import Layout from "@components/system_layout/layout/Layout";
 import { useNavigate } from "react-router-dom";
 
 // style
-import "./Index.css";
+import "./index.css";
 
 function App() {
 
